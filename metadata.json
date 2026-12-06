@@ -1,0 +1,6 @@
+{
+  "name": "EmpatiLab — Duyguya Duyarlı Akıllı Chatbot",
+  "description": "Gerçek zamanlı Türkçe NLP, duygu analizi, kural tabanlı sistem ve Q-Table pekiştirmeli öğrenme modüllerini canlı gösteren etkileşimli yapay zeka sohbet laboratuvarı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
